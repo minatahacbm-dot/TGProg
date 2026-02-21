@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-US">
+   <head>
+        <title>Login</title>
+    </head>  
+</html>
+
+<nav class="navbar">
+    <div class="logo"><h1>TGProg</h1></div>
+    
+    <div class="menu">
+      
+    <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Service</a></li>
+    <li><a href="#">Design</a></li>
+    </ul>
+    
+    </div>
+
+    <div class="search-button">
+     <input type="text" placeholder="Type to search">
+     <button>Search</button>
+    </div>
+                                                
+    <section id="main-section">
+      
+   <div class="about-purpose">
+   <h1 style="color: darkblue;">Web design & Web devolopment</h1>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat minus natus, mollitia ea aliquid illum dignissimos qui aspernatur possimus asperiores architecto porro magni quos doloribus unde dolores eveniet dolorum laudantium?</p>
+ </div>
+ 
+ 
+  <div class="join-us-button">
+  <button>Join Us</button>
+  </div>
+
+  <div class="login-here">
+ <p>Log in here</p>
+  </div>
+
+ <div class="input-email">
+ <input type="email" placeholder="Enter your email">
+</div>
+
+ <div class="password">
+ <input type="password" placeholder="Enter your password">
+ </div>
+
+ <div class="login-button">
+ <button>Login</button>
+ </div>
+
+<div class="login-error">
+ <p>If you do not have an account, try to use the following link <br><a href="https//www.com"> Sign Up </a></
+ </div>
+
+ <div class="again-login">
+ <p>Log in with</p>
+ </div>
+
+  <div class="app-icons">
+   <a href="#"><i class="bx bxl-facebook"></i></a>
+  <a href="#"><i class="bx bxl-instagram"></i></a>
+  <a href="#"><i class="bx bxl-twitter"></i></a>
+ <a href="#"><i class="bx bxl-google"></i></a>
+ 
+  </div>
+  </section>
+                                                
+                                                
+  <style>
+  
+  .join-us-button {
+  color: powderblue;}
+ 
+ .login-button {
+  color: powderblue;}
+  
+  .logo{
+  text-align: center;
+  background-color: purple;
+  margin-block: 10;}
+  
+  .menu{
+  background-color: white;}
+                                              
+      </style>
+    </div>
+</nav>
+
+
+                                              
